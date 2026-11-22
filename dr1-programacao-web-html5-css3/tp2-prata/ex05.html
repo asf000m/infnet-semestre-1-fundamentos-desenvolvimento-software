@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TP2 Prata - Exercício 5</title>
+
+  <link rel="stylesheet" href="styles/styles.css">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    article {
+      padding: 1rem 2rem;
+      border: 1px solid lightgray;
+    }
+
+    section {
+      padding: 1rem 0;
+      border-bottom: 1px solid lightcoral;
+    }
+
+    p {
+      padding: 0.5rem 0;
+    }
+
+    code {
+      color: darkblue;
+    }
+  </style>
+</head>
+
+<body>
+
+<article>
+
+  <head>
+    <h1>Tipos de seletores CSS</h1>
+  </head>
+  
+  <section>
+    <h2>Element type selector</h2>
+    <p>Seleciona por nome do elemento HTML.</p>
+    <code>E {property: value;}</code>
+  </section>
+  
+  <section>
+    <h2>Grouped (compound) selectors</h2>
+    <p>Seleciona vários elementos diferentes separados por vírgula e aplica o mesmo estilo para cada um.</p>
+    <code>E1, E2, E3 {property: value;}</code>
+  </section>
+  
+  <section>
+    <h2>Descendant selector combinator</h2>
+    <p>Seleciona o elemento E2 apenas se ele for descendente do elemento E1.</p>
+    <code>E1 E2 {property: value;}</code>
+  </section>
+  
+  <section>
+    <h2>Child selector combinator</h2>
+    <p>Seleciona o elemento E2 que é filho imediato do elemento E1.</p>
+    <code>E1 > E2 {property: value;}</code>
+  </section>
+  
+  <section>
+    <h2>ID selector</h2>
+    <p>Permite selecionar o elemento HTML pela seu atributo de id.</p>
+    <code>E#id {property: value;}</code><br>
+    <code>#id {property: value;}</code>
+  </section>
+  
+  <section>
+    <h2>Class selector</h2>
+    <p>Permite selecionar o elemento HTML pelo seu atributo de classe.</p>
+    <code>E.class {property: value;}</code><br>
+    <code>.class {property: value;}</code>
+  </section>
+  
+  <section>
+    <h2>Universal selector</h2>
+    <p>Seleciona todos os elementos HTML.</p>
+    <code>* {property: value;}</code>
+  </section>
+
+</article>
+
+</body>
+</html>

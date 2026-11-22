@@ -5,8 +5,9 @@
 }
 
 body {
-  padding: 1rem;
   width: 66dvw;
+  padding: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 h1 {
